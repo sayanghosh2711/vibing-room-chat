@@ -1,0 +1,16 @@
+{
+ "name": "Vibing Room",
+ "short_name": "Vibing Room",
+ "description": "Match, then spend the evening together in your own private room.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#0F0A1A",
+ "theme_color": "#0F0A1A",
+ "icons": [
+  { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+  { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+  { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+ ]
+}

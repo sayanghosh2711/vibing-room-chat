@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Safety – Vibing Room</title>
+<style>
+:root{--bg:#0F0A1A;--ink:#F4EEFF;--muted:#B5AAD0;--accent:#B794FF;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+main{max-width:720px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:2rem;letter-spacing:-.02em;margin:0 0 4px}
+h2{font-size:1.15rem;margin:28px 0 6px}
+.muted{color:var(--muted)} a{color:var(--accent)}
+.back{display:inline-block;margin-bottom:18px;text-decoration:none;font-weight:600}
+.note{border:1px solid var(--muted);border-radius:12px;padding:12px 14px;font-size:.92rem}
+</style></head><body><main>
+<a class="back" href="./">Back to <span class="app">Vibing Room</span></a>
+<h1>Safety</h1>
+<p class="muted">Last updated: November 2026</p>
+<p>A few rules keep rooms a good place to be. Breaking them gets an account removed.</p>
+
+<h2>Invites</h2>
+<ul>
+<li>An invite link lets <b>one</b> person into your room. Send it privately to the person you mean, not to a public group.</li>
+<li>If the wrong person joins, close the room from its menu and start a new one.</li>
+<li>Only open invite links from people you know.</li>
+</ul>
+
+<h2>In a room</h2>
+<ul>
+<li><b>On calls and screen shares,</b> remember the other person can record their own screen. Share only what you’d be comfortable with them keeping. Close tabs with private information before you share your screen.</li>
+<li><b>Never send passwords, bank details or one-time codes</b> to anyone in a room, however good the reason sounds.</li>
+<li>Be kind. Harassment, threats and unwanted sexual content are not allowed.</li>
+</ul>
+
+<h2>Report and block</h2>
+<p>Open the menu at the top of a room. Reports go to our moderators and are reviewed within 24 hours. Blocking closes your rooms with that person, deletes the conversations and stops them joining your invites. The other person isn’t told who reported or blocked them.</p>
+
+<h2>If you’re in danger</h2>
+<p>Contact your local emergency services first. Then tell us at <span class="email">the contact address on this site</span> so we can act on the account.</p>
+
+</main>
+<script src="app-info.js"></script>
+<script>
+  var I = window.APP_INFO || {};
+  document.querySelectorAll('.email').forEach(function(el){ if(I.supportEmail){ var a = document.createElement('a'); a.href = 'mailto:' + I.supportEmail; a.textContent = I.supportEmail; el.textContent = ''; el.appendChild(a); } });
+  document.querySelectorAll('.dev').forEach(function(el){ if(I.developerName) el.textContent = I.developerName; });
+  document.querySelectorAll('.app').forEach(function(el){ if(I.appName) el.textContent = I.appName; });
+</script>
+</body></html>

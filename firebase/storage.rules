@@ -1,0 +1,25 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Voice notes. The address contains the room's private code and a random id, so it can't be guessed.
+    // Up to 3 minutes (about 1 MB) for everyone while the app is free.
+    // When long voice notes become a Plus feature, swap the size line for the one in SETUP.md, "Charging later".
+    match /voice/{room}/{uid}/{file} {
+      allow read: if request.auth != null && request.auth.token.firebase.sign_in_provider != 'anonymous';
+      allow create: if request.auth != null
+        && request.auth.uid == uid
+        && request.resource.contentType.matches('audio/.*')
+        && request.resource.size < 1000 * 1024;
+      allow delete: if request.auth != null && request.auth.uid == uid;
+    }
+    // Profile photos. Any signed-in member can see them; only the owner can add or remove them.
+    match /photos/{uid}/{file} {
+      allow read: if request.auth != null && request.auth.token.firebase.sign_in_provider != 'anonymous';
+      allow create: if request.auth != null
+        && request.auth.uid == uid
+        && request.resource.contentType.matches('image/.*')
+        && request.resource.size < 1500 * 1024;
+      allow delete: if request.auth != null && request.auth.uid == uid;
+    }
+  }
+}

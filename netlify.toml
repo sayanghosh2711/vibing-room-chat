@@ -1,0 +1,4 @@
+# Tells Netlify to publish only the "web" folder when it deploys from GitHub.
+# No build step is needed: the site is plain files.
+[build]
+  publish = "web"

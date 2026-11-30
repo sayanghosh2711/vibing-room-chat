@@ -1,0 +1,204 @@
+{
+ "total": 33,
+ "failed": 0,
+ "rows": [
+  {
+   "section": "A. Cancelling an invite",
+   "name": "A cancelled invite disappears from the list",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "A. Cancelling an invite",
+   "name": "…and its link no longer lets anyone in",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "B. A call when one person’s tab closes or reloads",
+   "name": "Asha is told they left, and her call ends cleanly",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "B. A call when one person’s tab closes or reloads",
+   "name": "No stale “in a call” record is left behind",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "B. A call when one person’s tab closes or reloads",
+   "name": "After reloading, the other person is back in the same room with the history",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "C. A call nobody answers (40-second ring)",
+   "name": "The phone rings even when they aren’t in the room",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "C. A call nobody answers (40-second ring)",
+   "name": "After 40 seconds Asha is told there was no answer",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "C. A call nobody answers (40-second ring)",
+   "name": "The ringing stops on the other side",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "C. A call nobody answers (40-second ring)",
+   "name": "A “Missed call” note is left in the chat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "C. A call nobody answers (40-second ring)",
+   "name": "Nothing left ringing in the database",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "D. Editing your name, deleting your messages, signing out and back in",
+   "name": "A new name shows on the You tab",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "D. Editing your name, deleting your messages, signing out and back in",
+   "name": "…and in the other person’s open room without reloading",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "D. Editing your name, deleting your messages, signing out and back in",
+   "name": "“Delete my messages” clears them for both people",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "D. Editing your name, deleting your messages, signing out and back in",
+   "name": "Signing out shows Asha as offline",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "D. Editing your name, deleting your messages, signing out and back in",
+   "name": "Signing back in returns to the app with the room still there",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "D. Editing your name, deleting your messages, signing out and back in",
+   "name": "No rule refusals in any of the above",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "section": "D. Editing your name, deleting your messages, signing out and back in",
+   "name": "No JavaScript errors",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "E. Exactly as shipped: everything free, no test hooks",
+   "name": "Start a room, invite, join and chat all work",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "E. Exactly as shipped: everything free, no test hooks",
+   "name": "A video call starts with no upgrade prompt",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "E. Exactly as shipped: everything free, no test hooks",
+   "name": "Both see each other on video, side by side",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "E. Exactly as shipped: everything free, no test hooks",
+   "name": "Screen sharing opens the sharing guide, not an upgrade prompt",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "E. Exactly as shipped: everything free, no test hooks",
+   "name": "The shared screen arrives with its sound",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "E. Exactly as shipped: everything free, no test hooks",
+   "name": "A voice note keeps recording past 30 seconds",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "E. Exactly as shipped: everything free, no test hooks",
+   "name": "…and arrives",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "E. Exactly as shipped: everything free, no test hooks",
+   "name": "The gift button is hidden (gifts are switched off as shipped)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "E. Exactly as shipped: everything free, no test hooks",
+   "name": "No plan, prices or upgrade button anywhere",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "E. Exactly as shipped: everything free, no test hooks",
+   "name": "Nothing left over from the dating version on screen",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "E. Exactly as shipped: everything free, no test hooks",
+   "name": "The app is called Vibing Room",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "E. Exactly as shipped: everything free, no test hooks",
+   "name": "The admin page explains it needs Firebase instead of breaking",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "E. Exactly as shipped: everything free, no test hooks",
+   "name": "terms.html loads and has no dating wording",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "E. Exactly as shipped: everything free, no test hooks",
+   "name": "privacy.html loads and has no dating wording",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "E. Exactly as shipped: everything free, no test hooks",
+   "name": "safety.html loads and has no dating wording",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "E. Exactly as shipped: everything free, no test hooks",
+   "name": "No JavaScript errors as shipped",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

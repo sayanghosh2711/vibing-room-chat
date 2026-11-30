@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Vibing Room</title>
+<meta name="description" content="Start a room, send the invite link, and watch, talk and chat together.">
+<meta name="theme-color" content="#0F0A1A">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-cards" viewBox="0 0 24 24"><rect x="5" y="4" width="11" height="15" rx="2.5"/><path d="M19 8.5v9A2.5 2.5 0 0 1 16.5 20H9"/></symbol>
+    <symbol id="i-door" viewBox="0 0 24 24"><path d="M6 20V5.5A1.5 1.5 0 0 1 7.5 4h9A1.5 1.5 0 0 1 18 5.5V20M4 20h16M14.5 12.2v.1"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c.8-3.8 3.9-5.8 7.5-5.8s6.700 2 7.500 5.800"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.200 4h3l1.300 3.800-1.900 1.500a11 11 0 0 0 5.100 5.100l1.500-1.900 3.800 1.300v3A2.200 2.200 0 0 1 16.800 19 13.800 13.800 0 0 1 4 6.200 2.200 2.200 0 0 1 6.200 4z"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><rect x="3.500" y="6.500" width="12" height="11" rx="2.500"/><path d="M15.500 10.500l5-2.500v8l-5-2.500"/></symbol>
+    <symbol id="i-screen" viewBox="0 0 24 24"><rect x="3.500" y="5" width="17" height="11.500" rx="2"/><path d="M9 20h6M12 16.500V20M12 13.500v-5M9.800 10.500L12 8.300l2.200 2.200"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><rect x="4.500" y="10.500" width="15" height="9.500" rx="1.500"/><path d="M3.500 7.500h17v3h-17zM12 7.500V20M12 7.500c-1.500-4-5.500-3.500-5 0M12 7.500c1.500-4 5.500-3.500 5 0"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3.500" width="6" height="10.500" rx="3"/><path d="M5.500 11.500a6.500 6.500 0 0 0 13 0M12 18v2.500"/></symbol>
+    <symbol id="i-micoff" viewBox="0 0 24 24"><path d="M9 9V6.500a3 3 0 0 1 5.800-1M15 11.500a3 3 0 0 1-4.600 2.100M5.500 11.500a6.500 6.500 0 0 0 10.700 5M18.500 11.500c0 .9-.2 1.700-.5 2.500M12 18v2.500M4 4l16 16"/></symbol>
+    <symbol id="i-camoff" viewBox="0 0 24 24"><path d="M15.500 13.500V15a2.500 2.500 0 0 1-2.500 2.500H6A2.500 2.500 0 0 1 3.500 15V9A2.500 2.500 0 0 1 6 6.500h.500M10.500 6.500H13A2.500 2.500 0 0 1 15.500 9v1.500l5-2.500v8M4 4l16 16"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M4.500 12L20 4.500 16 20l-4-6.500zM12 13.500L20 4.500"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M14.500 5.500L8 12l6.500 6.500"/></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24"><circle cx="5.500" cy="12" r="1.200"/><circle cx="12" cy="12" r="1.200"/><circle cx="18.500" cy="12" r="1.200"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.500v14H7zM13.500 5H17v14h-3.500z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M6 5.500l9 6.500-9 6.500zM18 5.500v13"/></symbol>
+    <symbol id="i-hangup" viewBox="0 0 24 24"><path d="M3.500 14.500c0-1.500.5-2.500 1.500-3.200a13 13 0 0 1 14 0c1 .7 1.500 1.700 1.500 3.200l-.3 1.300-3.700-.8-.5-2.500a10 10 0 0 0-8 0L7.500 15l-3.700.8z"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4.500 9.500v-5h5M19.500 9.500v-5h-5M4.500 14.500v5h5M19.500 14.500v5h-5"/></symbol>
+    <symbol id="i-tv" viewBox="0 0 24 24"><rect x="3.500" y="6" width="17" height="12" rx="2.500"/><path d="M10.500 9.800v4.400l3.800-2.200z"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8.500 7h11M8.500 12h11M8.500 17h11M4.500 7v.1M4.500 12v.1M4.500 17v.1"/></symbol>
+    <symbol id="i-flip" viewBox="0 0 24 24"><path d="M4 9a8 8 0 0 1 14-3l2 2M20 15a8 8 0 0 1-14 3l-2-2M20 4v4h-4M4 20v-4h4"/></symbol>
+    <symbol id="i-pip" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><rect x="11.5" y="11.500" width="7" height="5.500" rx="1" fill="currentColor"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8.500h3l1.500-2.500h7L17 8.500h3v10H4z"/><circle cx="12" cy="13.200" r="3.200"/></symbol>
+  </defs>
+</svg>
+
+<div id="boot" class="boot"><div class="mark" aria-hidden="true"></div><p>Opening the door…</p></div>
+
+<!-- ───────── Sign in ───────── -->
+<main id="loginView" class="auth" hidden>
+  <section class="auth-hero">
+    <p class="brand"><span class="mark" aria-hidden="true"></span><span id="brandName">Vibing Room</span></p>
+    <h1>Together, even when you’re not.</h1>
+    <p class="lede">Start a room and send the invite link. Then it’s the two of you: a video call, YouTube playing in sync, a shared screen, chat and voice notes.</p>
+    <ul class="hero-list">
+      <li>One link, one guest. After they join, nobody else can get in.</li>
+      <li>Video and voice calls with screen sharing.</li>
+      <li>Watch YouTube at the same moment, wherever you both are.</li>
+    </ul>
+  </section>
+  <section class="auth-card">
+    <div id="demoLogin" hidden>
+      <h2>Try the demo</h2>
+      <p class="muted">This copy isn’t connected to a server yet, so everything stays in this browser. Start a room here, then open the invite link in a second tab and sign in as someone else.</p>
+      <div id="demoAccounts" class="demo-accounts"></div>
+      <label for="demoName">Your first name</label>
+      <input class="field" id="demoName" maxlength="30" autocomplete="given-name" placeholder="e.g. Sam">
+      <button class="btn primary wide" id="demoGo">Continue</button>
+    </div>
+    <div id="fbLogin" hidden>
+      <h2>Sign in</h2>
+      <button class="btn wide" id="googleBtn">Continue with Google</button>
+      <div class="or">or use email</div>
+      <label for="emailIn">Email</label>
+      <input class="field" id="emailIn" type="email" autocomplete="email">
+      <label for="pwIn">Password</label>
+      <input class="field" id="pwIn" type="password" autocomplete="current-password">
+      <div class="row">
+        <button class="btn primary" id="signInEmail">Sign in</button>
+        <button class="btn" id="createEmail">Create account</button>
+      </div>
+      <button class="linkbtn" id="resetPw">Forgot your password?</button>
+    </div>
+    <p class="status" id="loginStatus" role="status"></p>
+    <p class="fine">By continuing you agree to the <a href="terms.html" target="_blank" rel="noopener">Terms</a>, the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a> and the <a href="safety.html" target="_blank" rel="noopener">Safety rules</a>.</p>
+  </section>
+</main>
+
+<!-- ───────── Profile (first-time setup and editing) ───────── -->
+<main id="profileEdit" class="pedit" hidden>
+  <form id="profileForm" class="pform" novalidate>
+    <div class="pform-head">
+      <h2 id="pfTitle">Set up your profile</h2>
+      <button type="button" class="iconbtn" id="pfClose" aria-label="Close" hidden><svg class="ic"><use href="#i-x"/></svg></button>
+    </div>
+    <label for="pfName">Your name</label>
+    <input class="field" id="pfName" maxlength="30" autocomplete="given-name" required>
+
+    <fieldset class="photoset"><legend>Photo <small>(optional)</small></legend>
+      <div id="pfPhotos" class="photos"></div>
+      <input type="file" id="pfFile" accept="image/*" hidden>
+    </fieldset>
+
+    <label class="check" id="pfAgreeRow"><input type="checkbox" id="pfAgree"><span>I agree to the <a href="terms.html" target="_blank" rel="noopener">Terms</a> and <a href="safety.html" target="_blank" rel="noopener">Safety rules</a>.</span></label>
+    <p class="status" id="pfStatus" role="status"></p>
+    <button class="btn primary wide" id="pfSave">Continue</button>
+    <button type="button" class="linkbtn" id="pfSignOut">Sign out</button>
+  </form>
+</main>
+
+<!-- ───────── The app ───────── -->
+<div id="shell" class="shell" hidden>
+  <nav class="nav" id="nav" aria-label="Main">
+    <p class="brand"><span class="mark" aria-hidden="true"></span><span class="brand-text">Vibing Room</span></p>
+    <a href="#rooms" data-tab="rooms"><svg class="ic"><use href="#i-door"/></svg><span>Rooms</span><b class="badge" id="roomsBadge" hidden></b></a>
+    <a href="#me" data-tab="me"><svg class="ic"><use href="#i-user"/></svg><span>You</span></a>
+    <p class="nav-foot" id="demoFlag" hidden>Demo mode. Data stays in this browser.</p>
+  </nav>
+
+  <div class="views">
+    <section id="viewRooms" class="view" hidden>
+      <header class="vh"><h2>Rooms</h2></header>
+      <div class="panel startbox">
+        <h3>Start a room</h3>
+        <p class="muted">You’ll get a link to send. The first person to open it joins you, and from then on the room is private to the two of you.</p>
+        <button class="btn primary" id="startRoomBtn">Start a room</button>
+        <div class="joinrow">
+          <input class="field" id="joinIn" placeholder="Got an invite? Paste the link here" aria-label="Invite link or code" autocomplete="off">
+          <button class="btn" id="joinBtn">Join</button>
+        </div>
+      </div>
+      <ul id="roomsList" class="rooms"></ul>
+      <p id="roomsEmpty" class="muted roomsempty" hidden>Your rooms will show up here.</p>
+    </section>
+
+    <section id="viewMe" class="view" hidden>
+      <header class="vh"><h2>You</h2></header>
+      <div class="me-grid">
+        <div class="panel" id="meCard"></div>
+        <div class="panel" id="planPanel">
+          <h3 id="planName">Free plan</h3>
+          <p class="muted" id="planDetail"></p>
+          <div class="row">
+            <button class="btn primary" id="getPlusBtn">See Plus plans</button>
+            <button class="btn" id="cancelWebBtn" hidden>Cancel Plus</button>
+            <button class="btn" id="demoPlusBtn" hidden>Turn on Plus (demo)</button>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Calls</h3>
+          <label class="check"><input type="checkbox" id="saverChk"><span>Data saver: lower video quality on calls and screen shares</span></label>
+        </div>
+        <div class="panel" id="blockedBlock" hidden>
+          <h3>People you’ve blocked</h3>
+          <div id="blockedList"></div>
+        </div>
+        <div class="panel">
+          <h3>Account</h3>
+          <p class="muted" id="acctEmail"></p>
+          <p class="links"><a href="safety.html" target="_blank" rel="noopener">Safety</a><a href="terms.html" target="_blank" rel="noopener">Terms</a><a href="privacy.html" target="_blank" rel="noopener">Privacy</a><a id="contactLink" hidden>Contact us</a></p>
+          <div class="row">
+            <button class="btn" id="signOutBtn">Sign out</button>
+            <button class="btn danger" id="deleteAcctBtn">Delete account</button>
+            <button class="btn" id="demoResetBtn" hidden>Reset demo data</button>
+          </div>
+          <p class="status" id="acctStatus" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- A private room -->
+    <section id="viewRoom" class="room" hidden>
+      <header class="rh">
+        <a class="iconbtn" href="#rooms" id="roomBack" aria-label="Back to rooms"><svg class="ic"><use href="#i-back"/></svg></a>
+        <button class="who" id="roomWho"><span class="av" id="roomAv"></span><span class="who-text"><b id="roomName"></b><small id="roomSub"></small></span></button>
+        <div class="rh-actions">
+          <button class="iconbtn" id="voiceBtn" aria-label="Start a voice call"><svg class="ic"><use href="#i-phone"/></svg></button>
+          <button class="iconbtn" id="videoBtn" aria-label="Start a video call"><svg class="ic"><use href="#i-video"/></svg></button>
+          <button class="iconbtn" id="shareBtn" aria-label="Share your screen"><svg class="ic"><use href="#i-screen"/></svg></button>
+          <button class="iconbtn" id="roomMenu" aria-label="More options"><svg class="ic"><use href="#i-more"/></svg></button>
+        </div>
+      </header>
+
+      <div class="roombody">
+        <div class="stage" id="stage">
+          <div class="stage-main" id="stageMain">
+            <div id="stageEmpty" class="invite">
+              <h3 id="inviteTitle">Do something together</h3>
+              <div class="invite-btns">
+                <button id="inviteWatch"><svg class="ic"><use href="#i-tv"/></svg><b>Watch YouTube</b><small>Plays in sync for both of you</small></button>
+                <button id="inviteShare"><svg class="ic"><use href="#i-screen"/></svg><b>Share your screen</b><small>A tab, a window or an app</small></button>
+                <button id="inviteCall"><svg class="ic"><use href="#i-phone"/></svg><b>Start a call</b><small>Voice first, video if you like</small></button>
+              </div>
+            </div>
+            <div id="watchPane" class="pane" hidden>
+              <div id="player"></div>
+              <div id="watchBlank" class="pane-note">Paste a YouTube link below to start.</div>
+              <div id="tapSync" class="tapsync" hidden><button class="btn primary" id="tapBtn">Tap to play in sync</button></div>
+            </div>
+            <div id="screenPane" class="pane" hidden>
+              <video id="screenVideo" playsinline autoplay></video>
+              <div id="screenMine" class="pane-note" hidden><b>You’re sharing your screen</b><span id="screenMineSub"></span><button class="btn small" id="stopShareBtn">Stop sharing</button></div>
+              <button class="iconbtn fs" id="screenFs" aria-label="Full screen"><svg class="ic"><use href="#i-expand"/></svg></button>
+            </div>
+            <div id="tiles" class="tiles"></div>
+          </div>
+
+          <div id="stageTabs" class="stagetabs" hidden>
+            <button id="tabWatch" aria-pressed="false">YouTube</button>
+            <button id="tabScreen" aria-pressed="false">Screen</button>
+          </div>
+
+          <div id="watchBar" class="bar" hidden>
+            <button class="iconbtn" id="playBtn" aria-label="Play"><svg class="ic"><use href="#i-play"/></svg></button>
+            <button class="iconbtn" id="nextBtn" aria-label="Next video"><svg class="ic"><use href="#i-next"/></svg></button>
+            <span class="t" id="tCur">0:00</span>
+            <input type="range" id="seek" min="0" max="1000" value="0" aria-label="Seek">
+            <span class="t" id="tDur">0:00</span>
+            <input type="range" id="vol" min="0" max="100" value="80" aria-label="Volume" class="vol">
+            <button class="iconbtn" id="queueBtn" aria-label="Queue and add videos"><svg class="ic"><use href="#i-list"/></svg></button>
+            <button class="iconbtn" id="watchClose" aria-label="Close YouTube"><svg class="ic"><use href="#i-x"/></svg></button>
+          </div>
+          <div id="watchAdd" class="watchadd" hidden>
+            <div class="addrow">
+              <input class="field" id="linkIn" placeholder="Paste a YouTube link" inputmode="url" aria-label="YouTube link">
+              <button class="btn primary small" id="addBtn">Add</button>
+            </div>
+            <p class="syncinfo" id="syncInfo"></p>
+            <ol id="queue" class="queue"></ol>
+          </div>
+
+          <div id="callBar" class="bar callbar" hidden>
+            <span class="callinfo" id="callInfo"></span>
+            <div class="cbtn"><button class="iconbtn" id="camToggle" aria-label="Turn camera on"><svg class="ic"><use href="#i-video"/></svg></button><span>Camera</span></div>
+            <div class="cbtn" id="flipWrap" hidden><button class="iconbtn" id="flipCam" aria-label="Switch camera"><svg class="ic"><use href="#i-flip"/></svg></button><span>Flip</span></div>
+            <div class="cbtn"><button class="iconbtn" id="micToggle" aria-label="Mute microphone"><svg class="ic"><use href="#i-mic"/></svg></button><span>Mic</span></div>
+            <div class="cbtn"><button class="iconbtn" id="shareToggle" aria-label="Share your screen"><svg class="ic"><use href="#i-screen"/></svg></button><span>Share</span></div>
+            <div class="cbtn" id="pipWrap" hidden><button class="iconbtn" id="pipBtn" aria-label="Pop the video out into a small window"><svg class="ic"><use href="#i-pip"/></svg></button><span>Pop out</span></div>
+            <div class="cbtn"><button class="iconbtn hang" id="leaveCall" aria-label="Leave the call"><svg class="ic"><use href="#i-hangup"/></svg></button><span>End</span></div>
+          </div>
+        </div>
+
+        <div class="chatcol">
+          <button id="nowPlaying" class="nowplaying" hidden><span class="np-art" id="npArt"></span><span class="np-text"><b id="npTitle"></b><small id="npSub"></small></span><span class="np-go" aria-hidden="true"><svg class="ic"><use href="#i-play"/></svg></span></button>
+          <div id="reactBar" class="reactbar" aria-label="Reactions"></div>
+          <div id="chat" class="chat" role="log" aria-live="polite"></div>
+          <p class="typing" id="typing" aria-live="polite"></p>
+          <div id="recBar" class="recbar" hidden>
+            <button class="btn small" id="recCancel">Cancel</button>
+            <div class="level" id="level" aria-hidden="true"></div>
+            <span class="t" id="recTime">0:00</span>
+            <button class="btn primary small" id="recSend">Send</button>
+          </div>
+          <form id="composer" class="composer" autocomplete="off">
+            <button type="button" class="iconbtn" id="giftBtn" aria-label="Send a gift"><svg class="ic"><use href="#i-gift"/></svg></button>
+            <textarea id="msgIn" rows="1" maxlength="1000" placeholder="Message" aria-label="Message"></textarea>
+            <button type="button" class="iconbtn" id="micBtn" aria-label="Record a voice note"><svg class="ic"><use href="#i-mic"/></svg></button>
+            <button class="iconbtn send" id="sendBtn" aria-label="Send message" hidden><svg class="ic"><use href="#i-send"/></svg></button>
+          </form>
+          <p id="closedNote" class="closed" hidden>This room is closed.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- ───────── Overlays ───────── -->
+<div id="ringOverlay" class="overlay ring" hidden role="alertdialog" aria-labelledby="ringName">
+  <div class="ring-card">
+    <span class="av big" id="ringAv"></span>
+    <h3 id="ringName"></h3>
+    <p id="ringText"></p>
+    <div class="row">
+      <button class="btn danger" id="ringDecline">Decline</button>
+      <button class="btn" id="ringVoice">Answer with voice</button>
+      <button class="btn primary" id="ringVideo">Answer with video</button>
+    </div>
+  </div>
+</div>
+
+<div id="matchOverlay" class="overlay match" hidden role="dialog" aria-labelledby="matchTitle">
+  <div class="match-card">
+    <div class="pair"><span class="av big" id="matchAvMe"></span><span class="av big" id="matchAvThem"></span></div>
+    <h3 id="matchTitle"></h3>
+    <p id="matchText">You’re both in. Nobody else can join this room.</p>
+    <div class="row">
+      <button class="btn primary" id="matchOpen">Open the room</button>
+      <button class="btn" id="matchLater">Not now</button>
+    </div>
+  </div>
+</div>
+
+<div id="profileView" class="overlay" hidden role="dialog" aria-label="Profile">
+  <div class="pv-card"><button class="iconbtn pv-close" id="pvClose" aria-label="Close"><svg class="ic"><use href="#i-x"/></svg></button><div id="pvBody"></div></div>
+</div>
+
+<div id="giftView" class="overlay" hidden role="dialog" aria-labelledby="giftTitle">
+  <div class="gift-card">
+    <button class="iconbtn pv-close" id="giftClose" aria-label="Close"><svg class="ic"><use href="#i-x"/></svg></button>
+    <h3 id="giftTitle">Send a gift</h3>
+    <p class="muted" id="giftSub"></p>
+    <div id="giftGrid" class="giftgrid" role="radiogroup" aria-label="Gifts"></div>
+    <label for="giftNote">Add a note <small>(optional)</small></label>
+    <input class="field" id="giftNote" maxlength="120" placeholder="For your next slow morning">
+    <p class="fine" id="giftSafety">Only send a gift because you want to. If someone pressures you for gifts, money or codes, report them from the room menu.</p>
+    <p class="status" id="giftStatus" role="status"></p>
+    <button class="btn primary wide" id="giftSend" disabled>Choose a gift</button>
+  </div>
+</div>
+
+<div id="plusView" class="overlay" hidden role="dialog" aria-labelledby="plusTitle">
+  <div class="plus-card">
+    <button class="iconbtn pv-close" id="plusClose" aria-label="Close"><svg class="ic"><use href="#i-x"/></svg></button>
+    <h3 id="plusTitle">Vibing Room Plus</h3>
+    <ul class="plus-list" id="plusList"></ul>
+    <p class="muted">If either of you has Plus, video and screen sharing work for both of you in that room.</p>
+    <div class="plans">
+      <button id="planYearly" aria-pressed="true"><b>Yearly</b><span id="priceYearly"></span><small id="yearlyNote"></small></button>
+      <button id="planMonthly" aria-pressed="false"><b>Monthly</b><span id="priceMonthly"></span></button>
+    </div>
+    <p class="status" id="plusStatus" role="status"></p>
+    <button class="btn primary wide" id="plusCta">Subscribe</button>
+    <p class="fine" id="plusFine"></p>
+  </div>
+</div>
+
+<div id="sheet" class="sheetwrap" hidden>
+  <div class="sheet" role="dialog" aria-labelledby="sheetTitle">
+    <h3 id="sheetTitle"></h3>
+    <p id="sheetText"></p>
+    <div id="sheetBody"></div>
+    <div id="sheetBtns" class="sheetbtns"></div>
+    <button class="linkbtn" id="sheetClose">Close</button>
+  </div>
+</div>
+
+<p id="offline" class="offline" hidden>You’re offline. Messages will send when you’re back.</p>
+<p id="toast" class="toast" role="status" hidden></p>
+
+<script src="config.js"></script>
+<script src="app-info.js"></script>
+<script src="settings.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

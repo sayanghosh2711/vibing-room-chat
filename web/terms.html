@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Terms of Use – Vibing Room</title>
+<style>
+:root{--bg:#0F0A1A;--ink:#F4EEFF;--muted:#B5AAD0;--accent:#B794FF;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+main{max-width:720px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:2rem;letter-spacing:-.02em;margin:0 0 4px}
+h2{font-size:1.15rem;margin:28px 0 6px}
+.muted{color:var(--muted)} a{color:var(--accent)}
+.back{display:inline-block;margin-bottom:18px;text-decoration:none;font-weight:600}
+.note{border:1px solid var(--muted);border-radius:12px;padding:12px 14px;font-size:.92rem}
+</style></head><body><main>
+<a class="back" href="./">Back to <span class="app">Vibing Room</span></a>
+<h1>Terms of Use</h1>
+<p class="muted">Last updated: November 2026</p>
+<p>These terms are an agreement between you and <span class="dev">the developer named on this site</span> for using <span class="app">Vibing Room</span> (“the app”).</p>
+
+<h2>1. Who can use the app</h2>
+<p>You must be 13 or older, or the minimum age for online services in your country if that is higher. One account per person.</p>
+
+<h2>2. How to behave</h2>
+<p>You agree not to:</p>
+<ul>
+<li>harass, threaten, shame or bully anyone;</li>
+<li>send sexual content to someone who hasn’t clearly asked for it, or any sexual content involving minors;</li>
+<li>post hate speech, or content that promotes violence or self-harm;</li>
+<li>pretend to be someone else;</li>
+<li>record, screenshot or share another person’s calls, shared screen or messages without their permission;</li>
+<li>share content you don’t have the right to share. That includes screen sharing films, shows or sport from services whose own terms don’t allow it;</li>
+<li>use bots, or try to get around the app’s limits or security.</li>
+</ul>
+<p>We can remove content, close rooms and ban accounts that break these rules, without notice.</p>
+
+<h2>3. Rooms and invites</h2>
+<p>A room is for two people. Whoever starts it gets an invite link; the first person to open that link joins. Either person can close the room at any time, which deletes the conversation for both.</p>
+
+<h2>4. Reporting and blocking</h2>
+<p>You can report or block the other person from the room’s menu. We review reports within 24 hours. Blocking closes your rooms with that person and stops them joining your invites. Please read the <a href="safety.html">Safety rules</a>.</p>
+
+<h2>5. Price</h2>
+<p>The app is free to use today. We may later offer a paid plan (“Plus”) or gift vouchers. If we do, prices will be shown before you pay, a subscription will renew until you cancel it on the <b>You</b> tab, and a delivered voucher code can’t be refunded.</p>
+
+<h2>6. YouTube and other services</h2>
+<p>Watching YouTube in the app uses YouTube’s embedded player and is covered by the <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Terms of Service</a>. Screen sharing shows the other person whatever is on your screen; many streaming services block this or forbid it in their terms, and the app does not and will not bypass their protections.</p>
+
+<h2>7. Your content</h2>
+<p>You keep ownership of what you post. You give us permission to store and show it as needed to run the app.</p>
+
+<h2>8. The service</h2>
+<p>The app is provided as it is. We work to keep it running but can’t promise it will always be available or free of faults. To the extent the law allows, we aren’t liable for the conduct of other users or for losses arising from your use of the app.</p>
+
+<h2>9. Ending your account</h2>
+<p>You can delete your account at any time from the <b>You</b> tab. We can suspend or end accounts that break these terms.</p>
+
+<h2>10. Contact</h2>
+<p>Questions: <span class="email">the contact address on this site</span>.</p>
+
+<p class="note">This text is a starting template written for this app. Have a lawyer review it for the countries you operate in before you launch.</p>
+
+</main>
+<script src="app-info.js"></script>
+<script>
+  var I = window.APP_INFO || {};
+  document.querySelectorAll('.email').forEach(function(el){ if(I.supportEmail){ var a = document.createElement('a'); a.href = 'mailto:' + I.supportEmail; a.textContent = I.supportEmail; el.textContent = ''; el.appendChild(a); } });
+  document.querySelectorAll('.dev').forEach(function(el){ if(I.developerName) el.textContent = I.developerName; });
+  document.querySelectorAll('.app').forEach(function(el){ if(I.appName) el.textContent = I.appName; });
+</script>
+</body></html>

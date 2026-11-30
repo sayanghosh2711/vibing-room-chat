@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Admin – Vibing Room</title>
+<style>
+:root{--bg:#F3EEF9;--surface:#fff;--ink:#1F1B3D;--muted:#6A6590;--accent:#D23A62;--line:#DCD4EC;--danger:#B3261E;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#151226;--surface:#1E1A36;--ink:#F2EEFC;--muted:#A7A1CB;--accent:#FF6E8E;--line:#342F5C;--danger:#FF8A80;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+main{max-width:900px;margin:0 auto;padding:24px 18px 60px}
+h1{margin:0 0 4px;font-size:1.8rem;letter-spacing:-.02em}h2{margin:28px 0 10px;font-size:1.15rem;display:flex;gap:10px;align-items:center}
+.muted{color:var(--muted)}.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:10px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center}
+button{font:inherit;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 14px;font-weight:600;cursor:pointer;min-height:40px}
+button.danger{color:var(--danger);border-color:var(--danger)}button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+input{font:inherit;color:inherit;background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:8px 10px;min-width:0}
+code{background:var(--bg);padding:2px 6px;border-radius:6px;word-break:break-all}
+.msg{background:var(--bg);border-radius:12px;padding:8px 12px;margin-top:8px;white-space:pre-wrap;overflow-wrap:anywhere}
+.count{background:var(--accent);color:#fff;border-radius:999px;font-size:.75rem;padding:1px 8px}
+small{color:var(--muted)}
+</style></head><body><main>
+<h1>Vibing Room admin</h1>
+<p class="muted" id="who">Signing in…</p>
+<div id="setup" class="card" hidden></div>
+<div id="panel" hidden>
+  <div class="card"><b>Members with a profile:</b> <span id="memberCount">…</span> · <b>Plus right now:</b> <span id="plusCount">…</span></div>
+  <h2>Reports <span class="count" id="rCount">0</span></h2>
+  <div id="reports"><p class="muted">No reports.</p></div>
+  <h2>Gifts waiting for a voucher code <span class="count" id="gCount">0</span></h2>
+  <p class="muted">These are paid for. Buy the voucher from your provider, paste the code, and the recipient gets it in their room. If you can’t deliver one, refund the payment in Razorpay and mark it refunded.</p>
+  <div id="gifts"><p class="muted">Nothing waiting.</p></div>
+  <h2>Banned people</h2>
+  <div id="banned"><p class="muted">Nobody is banned.</p></div>
+  <h2>Errors from people’s browsers <button id="clearErrors">Clear all</button></h2>
+  <div id="errors"><p class="muted">No errors reported.</p></div>
+</div>
+</main>
+<script src="config.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="admin.js"></script>
+</body></html>

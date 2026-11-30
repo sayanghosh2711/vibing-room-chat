@@ -1,0 +1,786 @@
+{
+ "total": 130,
+ "failed": 0,
+ "rows": [
+  {
+   "section": "1. Signing up",
+   "name": "Demo sign-in screen appears with no Firebase config",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "1. Signing up",
+   "name": "Empty name is refused",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "1. Signing up",
+   "name": "Name is carried into the profile form",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "1. Signing up",
+   "name": "An offensive name is refused",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "1. Signing up",
+   "name": "Agreeing to the Terms is required",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "1. Signing up",
+   "name": "A photo can be added (optional)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "1. Signing up",
+   "name": "A name is all it takes: the app opens on Rooms",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "1. Signing up",
+   "name": "The profile holds a name and photo, nothing else personal",
+   "pass": true,
+   "detail": "{\"name\":\"Asha\",\"photos\":{\"0\":\"demo-blob:photos/demopg6nw6x3mx2h9072/am73azsg743z.jpg\"},\"plus\":false,\"createdAt\":1795995333815,\"lastActive\":1795995333817}"
+  },
+  {
+   "section": "2. Starting a room and inviting",
+   "name": "“Start a room” gives an invite link with a private code",
+   "pass": true,
+   "detail": "http://127.0.0.1:34209/web/index.html?join=2kmarzyxjm"
+  },
+  {
+   "section": "2. Starting a room and inviting",
+   "name": "The room waits in the list until someone joins",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "2. Starting a room and inviting",
+   "name": "Tapping the waiting room brings the invite link back",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "2. Starting a room and inviting",
+   "name": "Opening your own invite tells you to send it to someone else",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "2. Starting a room and inviting",
+   "name": "A made-up or old invite is refused politely",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "2. Starting a room and inviting",
+   "name": "No rule refusals so far",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "3. Joining with the link",
+   "name": "A new person who opens the link signs up and lands straight in the room",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "3. Joining with the link",
+   "name": "Asha is told “Ben joined your room”",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "3. Joining with the link",
+   "name": "Each sees the other’s name",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "3. Joining with the link",
+   "name": "Each sees the other as “Here now”",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "3. Joining with the link",
+   "name": "The room records exactly these two people",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "3. Joining with the link",
+   "name": "A third person using the same link is told the room is full",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "3. Joining with the link",
+   "name": "No rule refusals during inviting and joining",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "4. Chat, typing, seen, unread",
+   "name": "Ben sees “Asha is typing…”",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "4. Chat, typing, seen, unread",
+   "name": "Ben receives the message",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "4. Chat, typing, seen, unread",
+   "name": "Asha sees “Seen” under it",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "4. Chat, typing, seen, unread",
+   "name": "HTML in a message is shown as text, not run",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "4. Chat, typing, seen, unread",
+   "name": "Messages sent too fast are refused and the text is kept",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "4. Chat, typing, seen, unread",
+   "name": "…and it sends on the next try",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "4. Chat, typing, seen, unread",
+   "name": "A reaction shows on both sides, and floats up for the other person",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "4. Chat, typing, seen, unread",
+   "name": "Reactions add up into a shared tally",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "4. Chat, typing, seen, unread",
+   "name": "The tally can only go up one at a time (no jumping it to 500)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "4. Chat, typing, seen, unread",
+   "name": "Asha’s Rooms list shows the new message as unread",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "4. Chat, typing, seen, unread",
+   "name": "The Rooms tab shows an unread badge",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "4. Chat, typing, seen, unread",
+   "name": "Opening the room clears the unread mark",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "4. Chat, typing, seen, unread",
+   "name": "Deleting a message removes it for both people",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "4. Chat, typing, seen, unread",
+   "name": "No unexpected rule refusals in chat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "5. Voice notes",
+   "name": "Recording starts and shows a timer",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "5. Voice notes",
+   "name": "The voice note arrives for Ben",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "5. Voice notes",
+   "name": "Ben can play it, and the waveform fills as it plays",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "5. Voice notes",
+   "name": "The recording’s real waveform travels with the message",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "5. Voice notes",
+   "name": "The speed button steps through 1×, 1.5× and 2×",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "5. Voice notes",
+   "name": "Cancelling a recording sends nothing",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "5. Voice notes",
+   "name": "No rule refusals for voice notes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "6. Voice calls and ringing",
+   "name": "Asha sees “Calling Ben…” and Ben’s picture ringing",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "6. Voice calls and ringing",
+   "name": "Ben’s phone rings",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "6. Voice calls and ringing",
+   "name": "Declining ends the call for Asha with an explanation",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "6. Voice calls and ringing",
+   "name": "Answering connects the two of them",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "6. Voice calls and ringing",
+   "name": "Sound is flowing both ways",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "6. Voice calls and ringing",
+   "name": "Muting shows a muted badge on the other side",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "6. Voice calls and ringing",
+   "name": "Ben has Plus, so he can turn his camera on mid-call",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "6. Voice calls and ringing",
+   "name": "Asha is free, but video works for her too because her match has Plus",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "7. Screen sharing",
+   "name": "Before the picker opens, a guide says to choose the browser tab, and is honest about Netflix and Prime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "7. Screen sharing",
+   "name": "Asha sees “You’re sharing your screen”",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "7. Screen sharing",
+   "name": "The picker is asked for tab-friendly sharing: this app’s own tab excluded, sound included, tab switching allowed",
+   "pass": true,
+   "detail": "{\"video\":{\"frameRate\":{\"ideal\":30,\"max\":30}},\"audio\":true,\"preferCurrentTab\":false,\"selfBrowserSurface\":\"exclude\",\"systemAudio\":\"include\",\"surfaceSwitching\":\"include\"}"
+  },
+  {
+   "section": "7. Screen sharing",
+   "name": "Ben sees Asha’s screen as moving picture",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "7. Screen sharing",
+   "name": "The shared screen’s sound reaches Ben",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "7. Screen sharing",
+   "name": "Ben still sees Asha’s camera in a small tile",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "7. Screen sharing",
+   "name": "A “Pop out” (picture-in-picture) button is offered while there is video",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "7. Screen sharing",
+   "name": "Ben can’t start a second share while Asha is sharing",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "7. Screen sharing",
+   "name": "Stopping the share returns Ben to the call view",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "7. Screen sharing",
+   "name": "When Asha hangs up, Ben’s call ends too",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "7. Screen sharing",
+   "name": "Camera and microphone are released after the call",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "7. Screen sharing",
+   "name": "Sharing with no call running rings the other person",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "7. Screen sharing",
+   "name": "Joining shows the shared screen",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "7. Screen sharing",
+   "name": "No rule refusals during calls and sharing",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "section": "8. If you switch charging on later: what a free account can and can’t do",
+   "name": "Ben’s public “has Plus” flag is cleared",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "8. If you switch charging on later: what a free account can and can’t do",
+   "name": "Video call on the free plan shows the Plus prompt",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "8. If you switch charging on later: what a free account can and can’t do",
+   "name": "Screen share on the free plan shows the Plus prompt",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "8. If you switch charging on later: what a free account can and can’t do",
+   "name": "A free account can’t fake the Plus flag on its profile",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "8. If you switch charging on later: what a free account can and can’t do",
+   "name": "Voice calls work on the free plan",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "9. Watch YouTube together (simulated player: the sandbox has no internet)",
+   "name": "A non-YouTube link is refused",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "9. Watch YouTube together (simulated player: the sandbox has no internet)",
+   "name": "Adding a link starts it for Asha",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "9. Watch YouTube together (simulated player: the sandbox has no internet)",
+   "name": "The player opens by itself for Ben and plays the same video",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "9. Watch YouTube together (simulated player: the sandbox has no internet)",
+   "name": "Both players are within half a second of each other (0.00s)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "9. Watch YouTube together (simulated player: the sandbox has no internet)",
+   "name": "Ben pausing pauses it for Asha",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "9. Watch YouTube together (simulated player: the sandbox has no internet)",
+   "name": "Asha seeking to the middle moves Ben there too (301s, 0.00s apart)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "9. Watch YouTube together (simulated player: the sandbox has no internet)",
+   "name": "A second video queues instead of interrupting",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "9. Watch YouTube together (simulated player: the sandbox has no internet)",
+   "name": "“Next” moves both people to the second video",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "9. Watch YouTube together (simulated player: the sandbox has no internet)",
+   "name": "With her player closed, Asha gets a “now playing” card that reopens it",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "9. Watch YouTube together (simulated player: the sandbox has no internet)",
+   "name": "No rule refusals while watching",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "section": "10. Gift vouchers (demo payment)",
+   "name": "The gift list loads from the server",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "10. Gift vouchers (demo payment)",
+   "name": "“Pay” is disabled until a gift is chosen",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "10. Gift vouchers (demo payment)",
+   "name": "A gift card appears in Ben’s chat with the note",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "10. Gift vouchers (demo payment)",
+   "name": "Ben can open it once the voucher is delivered",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "10. Gift vouchers (demo payment)",
+   "name": "The sender’s tracker moves on to “Opened by Ben”",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "10. Gift vouchers (demo payment)",
+   "name": "The sender cannot read the voucher code",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "10. Gift vouchers (demo payment)",
+   "name": "Only the recipient can mark a gift opened, and only once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "10. Gift vouchers (demo payment)",
+   "name": "A member cannot forge a gift card in the chat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "10. Gift vouchers (demo payment)",
+   "name": "A member cannot mark their own gift as delivered or write a code",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "10. Gift vouchers (demo payment)",
+   "name": "The fourth gift in a day is refused",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "11. A third person tries to get in",
+   "name": "Cannot read the room’s chat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "11. A third person tries to get in",
+   "name": "Cannot read the call handshake",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "11. A third person tries to get in",
+   "name": "Cannot read what they are watching",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "11. A third person tries to get in",
+   "name": "Cannot post into the room",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "11. A third person tries to get in",
+   "name": "Cannot add reactions to their room",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "11. A third person tries to get in",
+   "name": "Cannot take a seat that is already taken, or push someone out",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "11. A third person tries to get in",
+   "name": "Cannot add the room to his own list",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "11. A third person tries to get in",
+   "name": "Cannot ring either of them",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "11. A third person tries to get in",
+   "name": "Cannot inject a call signal",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "11. A third person tries to get in",
+   "name": "Cannot read Asha’s list of rooms",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "11. A third person tries to get in",
+   "name": "Cannot read Asha’s private details",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "11. A third person tries to get in",
+   "name": "Cannot edit Asha’s profile",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "11. A third person tries to get in",
+   "name": "Cannot start a room with someone already seated in it",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "11. A third person tries to get in",
+   "name": "Cannot write a room into Asha’s list",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "11. A third person tries to get in",
+   "name": "Cannot give himself Plus",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "11. A third person tries to get in",
+   "name": "Cannot make himself an admin or ban someone",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "11. A third person tries to get in",
+   "name": "Cannot read reports or other people’s gifts",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "11. A third person tries to get in",
+   "name": "Cannot list all rooms or all invite codes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "12. Report, close a room, block",
+   "name": "Reporting a message confirms and offers to block",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "12. Report, close a room, block",
+   "name": "The report is stored with the message and both people",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "12. Report, close a room, block",
+   "name": "Closing the room sends Ben back to Rooms with it gone",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "12. Report, close a room, block",
+   "name": "Asha is moved out and told it closed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "12. Report, close a room, block",
+   "name": "The conversation is deleted",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "12. Report, close a room, block",
+   "name": "Nobody can write into the closed room, and the old link no longer works",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "12. Report, close a room, block",
+   "name": "They can start again with a fresh room and a fresh link",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "12. Report, close a room, block",
+   "name": "Blocking closes the room for both",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "12. Report, close a room, block",
+   "name": "Ben is listed under blocked people",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "12. Report, close a room, block",
+   "name": "A blocked person can’t join a new invite",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "13. Bans and deleting an account",
+   "name": "A banned person is signed out",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "13. Bans and deleting an account",
+   "name": "…and told why when they sign back in",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "13. Bans and deleting an account",
+   "name": "A banned account can’t read anything",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "13. Bans and deleting an account",
+   "name": "Deleting needs the word DELETE typed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "13. Bans and deleting an account",
+   "name": "The account is deleted and signed out",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "13. Bans and deleting an account",
+   "name": "Profile, private details and rooms are gone",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "14. Phone-sized screens",
+   "name": "Rooms fits a phone with nothing scrolling sideways",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "14. Phone-sized screens",
+   "name": "The invite sheet shows the link and Copy button on screen",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "14. Phone-sized screens",
+   "name": "The bare code works as well as the full link",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "14. Phone-sized screens",
+   "name": "The room fits a phone: composer visible, no sideways scroll",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "14. Phone-sized screens",
+   "name": "A call connects between two phones",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "14. Phone-sized screens",
+   "name": "The call controls fit on screen",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "section": "15. Browser console",
+   "name": "No JavaScript errors across all five sessions",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}
